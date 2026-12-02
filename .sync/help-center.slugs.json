@@ -7,13 +7,16 @@
       "18450638-account-sizes-and-prices"
     ],
     "18450639": [
-      "18450639-challenge-options-profit-split-boosted-leverage-and-daily-payouts"
+      "18450639-challenge-options-profit-split-boosted-leverage-and-daily-payouts",
+      "18450639-challenge-options-profit-split-and-boosted-leverage"
     ],
     "18450640": [
-      "18450640-legacy-challenge-rules"
+      "18450640-legacy-challenge-rules",
+      "18450640-classic-challenge-rules"
     ],
     "18450641": [
-      "18450641-blitz-challenge-rules"
+      "18450641-blitz-challenge-rules",
+      "18450641-turbo-challenge-rules"
     ],
     "18450642": [
       "18450642-goat-challenge-rules"
@@ -49,7 +52,8 @@
       "18450655-how-payouts-work"
     ],
     "18451763": [
-      "18451763-minimum-holding-time"
+      "18451763-minimum-holding-time",
+      "18451763-is-there-a-minimum-holding-time"
     ],
     "18451900": [
       "18451900-can-i-get-a-refund-or-reset-my-account"
